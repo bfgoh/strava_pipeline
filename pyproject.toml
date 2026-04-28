@@ -1,0 +1,10 @@
+[project]
+name = "strava-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14.0"
+dependencies = ["common-tools", "dlt[workspace]", "pytest"]
+
+[tool.uv.sources]
+common-tools = { git = "https://github.com/bfgoh/common_tools.git" }
